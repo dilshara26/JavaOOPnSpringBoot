@@ -1,7 +1,8 @@
-class Student extends User {
-    int studentID;
+public class Student extends User {
 
-    Student(String name, String email, int studentID) {
+    public int studentID;
+
+    public Student(String name, String email, int studentID) {
         super(name,email);
         this.studentID = studentID;
     }
@@ -9,11 +10,23 @@ class Student extends User {
     void requestSession() {
         System.out.println(name + " requested a tutoring session.");
     }
+    public int getStudentID() {
+        int tempid = studentID +1;
+        return tempid;
+    }
+
+    public void setStudentID(int studentID) {
+
+        this.studentID = studentID;
+    }
+
     @Override
     public void displayInfo(){
+
         super.displayInfo();
-        System.out.println("ID: "+ studentID);
+        System.out.println("Student Id: " + this.studentID);
     }
+
 
 
 

@@ -1,18 +1,33 @@
+import java.util.ArrayList;
 
 public class Main {
+
+
     public static void main(String[] args) {
 
-        Student s2 = new Student("Yasith", "y@g.com",2210);
-        s2.displayInfo();
+//        User ranil = new User("Ranil","sirikottuwa@gmail.com");
+//
+//        System.out.println(ranil.name);
+//
+//
+//        User Sajith = new User("Sajith","autocratic@gmail.com");
+//
+//        ranil.displayInfo();
+//        Sajith.displayInfo();
 
-        Student s3 = new Student("HH","DF",444);
-        s3.displayInfo();
+        ArrayList<String> subjects = new ArrayList<>();
+        subjects.add("Sinhala");
 
+//        Mentor tharana = new Mentor("Tharana","t@g",subjects, 4 );
+////        tharana.displayInfo();
+////        System.out.println(tharana.name);
+//
+//        User u1 = new User("kkk","ff");
+//
+//        Student ryan = new Student("Ryan", "g@a", 334);
+////        ryan.displayInfo();
 
-        Tutor t1 = new Tutor("Janih","j@","AWS");
-        t1.displayInfo();
-
-
+        MainMentor mm = new MainMentor("Sachith","t@g",subjects, 4,40);
 
 
     }

@@ -1,18 +1,19 @@
-import java.util.Calendar;
+public class User{
+    public String name;
+    public String email;
 
-class User{
-    String name;
-    String email;
-
-    public User(String name, String email){
+    //constructor
+    public User(String name, String em){
         this.name = name;
-        this.email = email;
+        this.email = em;
+        System.out.println("User Mentor Con");
     }
-    public void test(){
-        System.out.println("test");
-    }
+
     public void displayInfo() {
+        //
         System.out.println("Name: " + this.name + ", Email: " + this.email);
+        System.out.println();
+        //
     }
 
 }
